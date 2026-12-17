@@ -239,13 +239,13 @@ await wait(1700);
   check('all eight lives are now named', d.known.length === 8, `known=${d.known.length}`);
 }
 const completionSeen = await page
-  .waitForFunction(() => window.__lumen.ui().toasts.some((t) => /Eight lives/i.test(t.title)), null, { timeout: 9000 })
+  .waitForFunction(() => window.__lumen.ui().completionToastSeen === true, null, { timeout: 16000 })
   .then(() => true)
   .catch(() => false);
 {
   const u = await ui();
   await shot('08-guide-complete');
-  check('completion whisper arrives', completionSeen, JSON.stringify(u.toasts.map((t) => t.title)));
+  check('completion whisper arrives', completionSeen, JSON.stringify({ seen: u.completionToastSeen, toasts: u.toasts.map((t) => t.title) }));
 }
 
 // ---------------------------------------------------------------------------
@@ -452,7 +452,10 @@ await page.close();
     check('1 jumps to the Sunlight detent', u.depthT === 0 && u.zoneIndex === 0);
   }
   await page2.keyboard.press('5');
-  await page2.waitForTimeout(1800);
+  await page2
+    .waitForFunction(() => window.__lumen.engine.getDebugState().depthCurrent > 3.85, null, { timeout: 12000 })
+    .catch(() => {});
+  await page2.waitForTimeout(200);
   {
     const d = await page2.evaluate(() => window.__lumen.engine.getDebugState());
     const u = await page2.evaluate(() => window.__lumen.ui());

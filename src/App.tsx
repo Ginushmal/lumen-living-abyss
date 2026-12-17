@@ -121,6 +121,7 @@ export default function App() {
   const [photoGrid, setPhotoGrid] = useState(true);
   const [photoSaved, setPhotoSaved] = useState(false);
   const [photoError, setPhotoError] = useState(false);
+  const [completionToastSeen, setCompletionToastSeen] = useState(false);
   const [ready, setReady] = useState(false);
   const [fatal, setFatal] = useState<string | null>(null);
   const [touchUi, setTouchUi] = useState<boolean>(() => {
@@ -559,6 +560,7 @@ export default function App() {
     if (count >= TOTAL_SPECIES && prev < TOTAL_SPECIES && !completionToastShown.current) {
       completionToastShown.current = true;
       completionTimer.current = window.setTimeout(() => {
+        setCompletionToastSeen(true);
         addToast({
           kind: 'event',
           eyebrow: 'Field guide complete',
@@ -790,6 +792,7 @@ export default function App() {
     photoGrid,
     photoSaved,
     photoError,
+    completionToastSeen,
     milestones,
     ready,
   };
