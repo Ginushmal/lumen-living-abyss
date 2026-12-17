@@ -1,0 +1,26 @@
+
+LUMEN Viewports, Focus & Epigraph QA
+
+PASS  1366x768 arrival fits without overflow ΓÇö cta={"x":70.1875,"y":577.875,"width":210.484375,"height":58} rail={"x":1139.328125,"y":132.8125,"width":198,"height":502.375}
+PASS  guide autofocus lands on its close button
+PASS  Tab focus stays inside the modal drawer
+PASS  opening a specimen moves focus to its heading
+PASS  going back returns focus to the opened specimen
+PASS  closing the guide restores focus to its opener
+PASS  epigraph renders as a visible overlay ΓÇö {"x":253,"y":528.125,"width":860,"height":107.875}
+PASS  1024x768 arrival fits without overflow ΓÇö rail={"x":814.5,"y":152.078125,"width":188,"height":463.84375}
+PASS  1024x768 exploring controls fit the viewport ΓÇö [[23,708,116,42],[738,708,138,42],[886,708,116,42],[419,709,186,37]]
+PASS  844x390 landscape arrival fits ΓÇö cta={"x":21,"y":178.265625,"width":168.9375,"height":44} rail={"x":14,"y":268,"width":816,"height":64}
+PASS  844x390 landscape exploring chrome fits ΓÇö [[14,341,116,40],[140,341,40,40],[566,341,138,40],[714,341,116,40],[14,268,816,64]]
+PASS  844x390 landscape field guide fits ΓÇö {"x":366,"y":14,"width":464,"height":362}
+PASS  667x375 landscape arrival fits ΓÇö cta={"x":21,"y":171.40625,"width":168.9375,"height":44} rail={"x":14,"y":222,"width":639,"height":81}
+PASS  667x375 landscape exploring chrome fits ΓÇö [[14,320,100,42],[121,322,38,38],[488,320,79,42],[574,320,79,42],[14,222,639,81]]
+PASS  667x375 landscape field guide fits ΓÇö {"x":0,"y":30,"width":667,"height":345}
+PASS  320x568 arrival fits without overflow ΓÇö cta={"x":23,"y":244.75,"width":182.453125,"height":51} rail={"x":14,"y":415,"width":292,"height":81} title={"x":20,"y":79.515625,"width":280,"height":91.65625}
+PASS  320px exploring controls fit and clusters do not collide ΓÇö [[10,85],[100,40],[160,72],[237,73]]
+PASS  320x568 field guide sheet fits ΓÇö {"x":0,"y":45.453125,"width":320,"height":522.546875}
+PASS  system reduced-motion preference starts the piece in calm mode
+PASS  calm mode can be switched off and persists ΓÇö stored=false classCalm=false
+PASS  no console or page errors across viewport runs
+
+21/21 viewport checks passed. Screenshots: shots\qa-views

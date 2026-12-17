@@ -1,0 +1,37 @@
+
+LUMEN Mobile QA ΓÇö 390x844 DPR2 touch
+
+PASS  mobile scene loads ΓÇö 390x844 soft=true
+PASS  hero title wraps as two lines
+PASS  title font-size is mobile-scaled
+PASS  primary CTA fits the viewport
+PASS  depth rail fits the viewport
+PASS  sound pill fits the viewport
+PASS  no horizontal overflow on arrival ΓÇö {"scrollW":390,"innerW":390,"bodyScrollW":390}
+PASS  tap enters exploring and the hero is gone
+PASS  tap starts the score
+PASS  tapping open water releases light ΓÇö clicks=1
+PASS  whisper uses tap-first wording on touch ΓÇö touchUi=true hint=touch-sonar
+PASS  bottom controls all fit the mobile viewport ΓÇö {"sonarBox":true,"photoBox":true,"soundBox":true,"settingsBox":true}
+PASS  tapping Sonar fires an echo
+PASS  touch whisper advances to the dive hint ΓÇö dive
+PASS  explore scene is alive on mobile ΓÇö sipho=1.00 left=1.00 cuttle=0.66
+PASS  no horizontal overflow while exploring ΓÇö {"scrollW":390,"innerW":390,"bodyScrollW":390}
+PASS  field guide opens as a bottom sheet ΓÇö {"x":0,"y":115.53125,"width":390,"height":776.46875}
+PASS  guide list is inside the sheet and tappable ΓÇö {"x":10,"y":192.125,"width":370,"height":60}
+PASS  specimen riddle opens on mobile
+PASS  guide closes back to the scene
+PASS  help opens as a bottom sheet ΓÇö {"x":0,"y":115.53125,"width":390,"height":776.46875}
+PASS  settings opens as a bottom sheet ΓÇö {"x":0,"y":177.375,"width":390,"height":714.625}
+PASS  settings closes
+PASS  horizontal rail reaches Hadal on mobile ΓÇö current=3.95
+PASS  rail readout shows 10,916 m on mobile
+PASS  tap-first hints are all learned and the whisper rests ΓÇö hint=null
+PASS  photo button enters photo mode on mobile
+PASS  photo controls fit inside the mobile viewport ΓÇö {"bar":{"x":83.6875,"y":772,"width":222.625,"height":56},"top":{"x":133.59375,"y":14,"width":122.8125,"height":33}}
+PASS  photo mode does not overflow horizontally ΓÇö overflow=0
+PASS  touch Save frame downloads the composed PNG ΓÇö lumen-10916m-hadal-1797481069357.png 1972409b
+PASS  mobile exit returns to the deep
+PASS  mobile run stayed error-free
+
+32/32 mobile checks passed. Screenshots: shots\qa-mobile

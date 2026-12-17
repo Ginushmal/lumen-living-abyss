@@ -1,0 +1,169 @@
+{
+  "url": "http://127.0.0.1:4173/",
+  "passed": 32,
+  "total": 32,
+  "failed": 0,
+  "results": [
+    {
+      "name": "mobile scene loads",
+      "ok": true,
+      "detail": "390x844 soft=true"
+    },
+    {
+      "name": "hero title wraps as two lines",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "title font-size is mobile-scaled",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "primary CTA fits the viewport",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "depth rail fits the viewport",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sound pill fits the viewport",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no horizontal overflow on arrival",
+      "ok": true,
+      "detail": "{\"scrollW\":390,\"innerW\":390,\"bodyScrollW\":390}"
+    },
+    {
+      "name": "tap enters exploring and the hero is gone",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tap starts the score",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tapping open water releases light",
+      "ok": true,
+      "detail": "clicks=1"
+    },
+    {
+      "name": "whisper uses tap-first wording on touch",
+      "ok": true,
+      "detail": "touchUi=true hint=touch-sonar"
+    },
+    {
+      "name": "bottom controls all fit the mobile viewport",
+      "ok": true,
+      "detail": "{\"sonarBox\":true,\"photoBox\":true,\"soundBox\":true,\"settingsBox\":true}"
+    },
+    {
+      "name": "tapping Sonar fires an echo",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "touch whisper advances to the dive hint",
+      "ok": true,
+      "detail": "dive"
+    },
+    {
+      "name": "explore scene is alive on mobile",
+      "ok": true,
+      "detail": "sipho=1.00 left=1.00 cuttle=0.66"
+    },
+    {
+      "name": "no horizontal overflow while exploring",
+      "ok": true,
+      "detail": "{\"scrollW\":390,\"innerW\":390,\"bodyScrollW\":390}"
+    },
+    {
+      "name": "field guide opens as a bottom sheet",
+      "ok": true,
+      "detail": "{\"x\":0,\"y\":115.53125,\"width\":390,\"height\":776.46875}"
+    },
+    {
+      "name": "guide list is inside the sheet and tappable",
+      "ok": true,
+      "detail": "{\"x\":10,\"y\":192.125,\"width\":370,\"height\":60}"
+    },
+    {
+      "name": "specimen riddle opens on mobile",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "guide closes back to the scene",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "help opens as a bottom sheet",
+      "ok": true,
+      "detail": "{\"x\":0,\"y\":115.53125,\"width\":390,\"height\":776.46875}"
+    },
+    {
+      "name": "settings opens as a bottom sheet",
+      "ok": true,
+      "detail": "{\"x\":0,\"y\":177.375,\"width\":390,\"height\":714.625}"
+    },
+    {
+      "name": "settings closes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "horizontal rail reaches Hadal on mobile",
+      "ok": true,
+      "detail": "current=3.95"
+    },
+    {
+      "name": "rail readout shows 10,916 m on mobile",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tap-first hints are all learned and the whisper rests",
+      "ok": true,
+      "detail": "hint=null"
+    },
+    {
+      "name": "photo button enters photo mode on mobile",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "photo controls fit inside the mobile viewport",
+      "ok": true,
+      "detail": "{\"bar\":{\"x\":83.6875,\"y\":772,\"width\":222.625,\"height\":56},\"top\":{\"x\":133.59375,\"y\":14,\"width\":122.8125,\"height\":33}}"
+    },
+    {
+      "name": "photo mode does not overflow horizontally",
+      "ok": true,
+      "detail": "overflow=0"
+    },
+    {
+      "name": "touch Save frame downloads the composed PNG",
+      "ok": true,
+      "detail": "lumen-10916m-hadal-1797481069357.png 1972409b"
+    },
+    {
+      "name": "mobile exit returns to the deep",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile run stayed error-free",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "consoleErrors": []
+}

@@ -1,0 +1,114 @@
+{
+  "url": "http://127.0.0.1:4173/",
+  "passed": 21,
+  "total": 21,
+  "failed": 0,
+  "results": [
+    {
+      "name": "1366x768 arrival fits without overflow",
+      "ok": true,
+      "detail": "cta={\"x\":70.1875,\"y\":577.875,\"width\":210.484375,\"height\":58} rail={\"x\":1139.328125,\"y\":132.8125,\"width\":198,\"height\":502.375}"
+    },
+    {
+      "name": "guide autofocus lands on its close button",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Tab focus stays inside the modal drawer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "opening a specimen moves focus to its heading",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "going back returns focus to the opened specimen",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "closing the guide restores focus to its opener",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "epigraph renders as a visible overlay",
+      "ok": true,
+      "detail": "{\"x\":253,\"y\":528.125,\"width\":860,\"height\":107.875}"
+    },
+    {
+      "name": "1024x768 arrival fits without overflow",
+      "ok": true,
+      "detail": "rail={\"x\":814.5,\"y\":152.078125,\"width\":188,\"height\":463.84375}"
+    },
+    {
+      "name": "1024x768 exploring controls fit the viewport",
+      "ok": true,
+      "detail": "[[23,708,116,42],[738,708,138,42],[886,708,116,42],[419,709,186,37]]"
+    },
+    {
+      "name": "844x390 landscape arrival fits",
+      "ok": true,
+      "detail": "cta={\"x\":21,\"y\":178.265625,\"width\":168.9375,\"height\":44} rail={\"x\":14,\"y\":268,\"width\":816,\"height\":64}"
+    },
+    {
+      "name": "844x390 landscape exploring chrome fits",
+      "ok": true,
+      "detail": "[[14,341,116,40],[140,341,40,40],[566,341,138,40],[714,341,116,40],[14,268,816,64]]"
+    },
+    {
+      "name": "844x390 landscape field guide fits",
+      "ok": true,
+      "detail": "{\"x\":366,\"y\":14,\"width\":464,\"height\":362}"
+    },
+    {
+      "name": "667x375 landscape arrival fits",
+      "ok": true,
+      "detail": "cta={\"x\":21,\"y\":171.40625,\"width\":168.9375,\"height\":44} rail={\"x\":14,\"y\":222,\"width\":639,\"height\":81}"
+    },
+    {
+      "name": "667x375 landscape exploring chrome fits",
+      "ok": true,
+      "detail": "[[14,320,100,42],[121,322,38,38],[488,320,79,42],[574,320,79,42],[14,222,639,81]]"
+    },
+    {
+      "name": "667x375 landscape field guide fits",
+      "ok": true,
+      "detail": "{\"x\":0,\"y\":30,\"width\":667,\"height\":345}"
+    },
+    {
+      "name": "320x568 arrival fits without overflow",
+      "ok": true,
+      "detail": "cta={\"x\":23,\"y\":244.75,\"width\":182.453125,\"height\":51} rail={\"x\":14,\"y\":415,\"width\":292,\"height\":81} title={\"x\":20,\"y\":79.515625,\"width\":280,\"height\":91.65625}"
+    },
+    {
+      "name": "320px exploring controls fit and clusters do not collide",
+      "ok": true,
+      "detail": "[[10,85],[100,40],[160,72],[237,73]]"
+    },
+    {
+      "name": "320x568 field guide sheet fits",
+      "ok": true,
+      "detail": "{\"x\":0,\"y\":45.453125,\"width\":320,\"height\":522.546875}"
+    },
+    {
+      "name": "system reduced-motion preference starts the piece in calm mode",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "calm mode can be switched off and persists",
+      "ok": true,
+      "detail": "stored=false classCalm=false"
+    },
+    {
+      "name": "no console or page errors across viewport runs",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "consoleErrors": []
+}
