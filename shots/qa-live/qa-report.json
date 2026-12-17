@@ -1,0 +1,351 @@
+{
+  "url": "https://ginushmal.github.io/lumen-living-abyss/",
+  "swift": true,
+  "passed": 68,
+  "total": 68,
+  "failed": 0,
+  "results": [
+    {
+      "name": "arrival mode is active",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "first frame rendered",
+      "ok": true,
+      "detail": "t=1.88 soft=true"
+    },
+    {
+      "name": "fresh expedition has no species logged",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sound is off until the visitor chooses it",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "primary CTA is visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "depth rail shows 1,840 m midnight",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "CTA enters exploring mode and dissolves hero",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "CTA wakes the generative score",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "descent hint waits for movement",
+      "ok": true,
+      "detail": "hint=move"
+    },
+    {
+      "name": "movement teaches the first whisper",
+      "ok": true,
+      "detail": "hint=light"
+    },
+    {
+      "name": "five light releases trigger the bloom",
+      "ok": true,
+      "detail": "clicks=5 env=0.74"
+    },
+    {
+      "name": "the bloom logs Noctiluca aurora",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "the water-memory whisper fires",
+      "ok": true,
+      "detail": "hint=sonar"
+    },
+    {
+      "name": "sonar reveals the hidden population",
+      "ok": true,
+      "detail": "known=noctiluca,aurelia,vesper,sipho,manta"
+    },
+    {
+      "name": "resonance pips appear once five species are known",
+      "ok": true,
+      "detail": "pips=1 count=0"
+    },
+    {
+      "name": "dive whisper follows sonar",
+      "ok": true,
+      "detail": "hint=dive"
+    },
+    {
+      "name": "stillness summons the Glass Cuttle",
+      "ok": true,
+      "detail": "alpha=0.80"
+    },
+    {
+      "name": "cuttle stays undiscovered before contact",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "clicking the shy cuttlefish logs Sepia vitrea",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "at least five species known before three knocks",
+      "ok": true,
+      "detail": "known=6"
+    },
+    {
+      "name": "three knocks summon the Light Whale",
+      "ok": true,
+      "detail": "t=0.60"
+    },
+    {
+      "name": "the epigraph answers at the start of the pass",
+      "ok": true,
+      "detail": "The dark answers"
+    },
+    {
+      "name": "the leviathan crosses the frame",
+      "ok": true,
+      "detail": "alpha=1.00 t=4.43"
+    },
+    {
+      "name": "field guide now holds the whale",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "whale pass completes cleanly",
+      "ok": true,
+      "detail": "t=21.0 passed=1"
+    },
+    {
+      "name": "closing epigraph appears",
+      "ok": true,
+      "detail": "It was never hiding. You were looking with light."
+    },
+    {
+      "name": "seven of eight species logged so far",
+      "ok": true,
+      "detail": "known=7"
+    },
+    {
+      "name": "End key dives to the Hadal detent (10,916 m)",
+      "ok": true,
+      "detail": "depthT=4 zone=4"
+    },
+    {
+      "name": "depth transitions to Hadal",
+      "ok": true,
+      "detail": "current=3.99"
+    },
+    {
+      "name": "the Storm Eel wakes in the trench",
+      "ok": true,
+      "detail": "eelAlpha=0.97"
+    },
+    {
+      "name": "the guide whisper is the last unlearned hint",
+      "ok": true,
+      "detail": "hint=guide"
+    },
+    {
+      "name": "sounding the trench reveals Anguilla fulgur",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "all eight lives are now named",
+      "ok": true,
+      "detail": "known=8"
+    },
+    {
+      "name": "completion whisper arrives",
+      "ok": true,
+      "detail": "{\"seen\":true,\"toasts\":[\"Eight lives, named in the dark.\"]}"
+    },
+    {
+      "name": "field guide opens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "guide shows 8 known entries and 0 locked",
+      "ok": true,
+      "detail": "8 known / 0 locked"
+    },
+    {
+      "name": "guide progress reads 08 logged",
+      "ok": true,
+      "detail": "08 LOGGED THE GUIDE IS COMPLETE"
+    },
+    {
+      "name": "specimen record shows Balaena lucis",
+      "ok": true,
+      "detail": "Balaena lucis"
+    },
+    {
+      "name": "specimen record shows Anguilla fulgur",
+      "ok": true,
+      "detail": "Anguilla fulgur"
+    },
+    {
+      "name": "Escape closes the field guide",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "P enters photo mode",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "G toggles the rule-of-thirds grid off",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "G toggles the rule-of-thirds grid on",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Save frame downloads a PNG",
+      "ok": true,
+      "detail": "lumen-10916m-hadal-1797487282241.png (2205832 bytes)"
+    },
+    {
+      "name": "photo UI confirms the save",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Escape exits photo mode back to the deep",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "settings opens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "calm motion switch toggles",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "calm motion switch restores",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Escape closes settings",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "help panel opens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "help explains the core gestures",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Escape closes help",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "reset asks for confirmation before erasing",
+      "ok": true,
+      "detail": "Erase & reset"
+    },
+    {
+      "name": "reset returns LUMEN to a fresh arrival",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "reset clears the persisted field guide",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "R releases a light at the scene center",
+      "ok": true,
+      "detail": "clicks=1 hint=sonar"
+    },
+    {
+      "name": "M mutes the score",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "M unmutes the score",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Space fires sonar via keyboard",
+      "ok": true,
+      "detail": "pulses=1"
+    },
+    {
+      "name": "G opens the field guide",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scene shortcuts stay quiet while the guide is open",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Escape closes the guide",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scrolling dives with the sounding line",
+      "ok": true,
+      "detail": "2 -> 2.5"
+    },
+    {
+      "name": "1 jumps to the Sunlight detent",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "5 jumps to the Hadal detent and the palette follows",
+      "ok": true,
+      "detail": "current=3.96"
+    },
+    {
+      "name": "shortcut page stayed error-free",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no page errors or console errors",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "savedFile": "shots\\qa-live\\13-photo-saved.png",
+  "consoleErrors": []
+}

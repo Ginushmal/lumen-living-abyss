@@ -1,0 +1,73 @@
+
+LUMEN QA ΓÇö https://ginushmal.github.io/lumen-living-abyss/ (SwiftShader software WebGL)
+
+PASS  arrival mode is active
+PASS  first frame rendered ΓÇö t=1.88 soft=true
+PASS  fresh expedition has no species logged
+PASS  sound is off until the visitor chooses it
+PASS  primary CTA is visible
+PASS  depth rail shows 1,840 m midnight
+PASS  CTA enters exploring mode and dissolves hero
+PASS  CTA wakes the generative score
+PASS  descent hint waits for movement ΓÇö hint=move
+PASS  movement teaches the first whisper ΓÇö hint=light
+PASS  five light releases trigger the bloom ΓÇö clicks=5 env=0.74
+PASS  the bloom logs Noctiluca aurora
+PASS  the water-memory whisper fires ΓÇö hint=sonar
+PASS  sonar reveals the hidden population ΓÇö known=noctiluca,aurelia,vesper,sipho,manta
+PASS  resonance pips appear once five species are known ΓÇö pips=1 count=0
+PASS  dive whisper follows sonar ΓÇö hint=dive
+PASS  stillness summons the Glass Cuttle ΓÇö alpha=0.80
+PASS  cuttle stays undiscovered before contact
+PASS  clicking the shy cuttlefish logs Sepia vitrea
+PASS  at least five species known before three knocks ΓÇö known=6
+PASS  three knocks summon the Light Whale ΓÇö t=0.60
+PASS  the epigraph answers at the start of the pass ΓÇö The dark answers
+PASS  the leviathan crosses the frame ΓÇö alpha=1.00 t=4.43
+PASS  field guide now holds the whale
+PASS  whale pass completes cleanly ΓÇö t=21.0 passed=1
+PASS  closing epigraph appears ΓÇö It was never hiding. You were looking with light.
+PASS  seven of eight species logged so far ΓÇö known=7
+PASS  End key dives to the Hadal detent (10,916 m) ΓÇö depthT=4 zone=4
+PASS  depth transitions to Hadal ΓÇö current=3.99
+PASS  the Storm Eel wakes in the trench ΓÇö eelAlpha=0.97
+PASS  the guide whisper is the last unlearned hint ΓÇö hint=guide
+PASS  sounding the trench reveals Anguilla fulgur
+PASS  all eight lives are now named ΓÇö known=8
+PASS  completion whisper arrives ΓÇö {"seen":true,"toasts":["Eight lives, named in the dark."]}
+PASS  field guide opens
+PASS  guide shows 8 known entries and 0 locked ΓÇö 8 known / 0 locked
+PASS  guide progress reads 08 logged ΓÇö 08 LOGGED THE GUIDE IS COMPLETE
+PASS  specimen record shows Balaena lucis ΓÇö Balaena lucis
+PASS  specimen record shows Anguilla fulgur ΓÇö Anguilla fulgur
+PASS  Escape closes the field guide
+PASS  P enters photo mode
+PASS  G toggles the rule-of-thirds grid off
+PASS  G toggles the rule-of-thirds grid on
+PASS  Save frame downloads a PNG ΓÇö lumen-10916m-hadal-1797487282241.png (2205832 bytes)
+PASS  photo UI confirms the save
+PASS  Escape exits photo mode back to the deep
+PASS  settings opens
+PASS  calm motion switch toggles
+PASS  calm motion switch restores
+PASS  Escape closes settings
+PASS  help panel opens
+PASS  help explains the core gestures
+PASS  Escape closes help
+PASS  reset asks for confirmation before erasing ΓÇö Erase & reset
+PASS  reset returns LUMEN to a fresh arrival
+PASS  reset clears the persisted field guide ΓÇö []
+PASS  R releases a light at the scene center ΓÇö clicks=1 hint=sonar
+PASS  M mutes the score
+PASS  M unmutes the score
+PASS  Space fires sonar via keyboard ΓÇö pulses=1
+PASS  G opens the field guide
+PASS  scene shortcuts stay quiet while the guide is open
+PASS  Escape closes the guide
+PASS  scrolling dives with the sounding line ΓÇö 2 -> 2.5
+PASS  1 jumps to the Sunlight detent
+PASS  5 jumps to the Hadal detent and the palette follows ΓÇö current=3.96
+PASS  shortcut page stayed error-free
+PASS  no page errors or console errors
+
+68/68 checks passed. Screenshots: shots/qa-live

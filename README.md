@@ -184,11 +184,12 @@ shots/                        full QA screenshots + JSON reports + logs
 
 ## Verified — end-to-end QA
 
-Three Playwright suites drive real Chrome through the built production bundle. Results below are from the final build (`npm run build`; preview on `127.0.0.1:4173`).
+Three Playwright suites drive real Chrome through the built production bundle. Results below are from the final build, including the **public GitHub Pages deployment**.
 
 | Suite | What it proves | Result | Evidence |
 |---|---|---|---|
-| **Desktop journey** (`scripts/qa.mjs --swift`) | Arrival, hero, sound opt-in, onboarding whispers, five-light bloom, sonar discoveries, cuttlefish stillness, three-knock resonance, 21 s leviathan pass + epigraph, Hadal dive, eel discovery, all 8 species, field guide list/records, Photo Mode + real PNG download, settings/calm toggle, two-step reset + storage clearing, keyboard/wheel controls, zero console/page errors | **68 / 68 passed** | [report](shots/qa-swift/qa-report.json) · [log](shots/qa-swift/qa-log.txt) · [screenshots](shots/qa-swift/) |
+| **Live public deployment** (`scripts/qa.mjs --swift --url=https://ginushmal.github.io/lumen-living-abyss/`) | The full journey against the real hosted site: arrival, hero, sound opt-in, whispers, five-light bloom, sonar, cuttlefish stillness, three-knock resonance, leviathan + epigraph, Hadal dive, eel, all 8 species, guide records, Photo Mode + PNG download, settings/calm, two-step reset, keyboard/wheel controls — zero console/page errors | **68 / 68 passed** | [report](shots/qa-live/qa-report.json) · [log](shots/qa-live/qa-log.txt) · [screenshots](shots/qa-live/) |
+| **Desktop journey** (`scripts/qa.mjs --swift`, local build) | Arrival, hero, sound opt-in, onboarding whispers, five-light bloom, sonar discoveries, cuttlefish stillness, three-knock resonance, 21 s leviathan pass + epigraph, Hadal dive, eel discovery, all 8 species, field guide list/records, Photo Mode + real PNG download, settings/calm toggle, two-step reset + storage clearing, keyboard/wheel controls, zero console/page errors | **68 / 68 passed** | [report](shots/qa-swift/qa-report.json) · [log](shots/qa-swift/qa-log.txt) · [screenshots](shots/qa-swift/) |
 | **Mobile touch** (`scripts/qa-mobile.mjs`) | 390×844 DPR 2 touch device: arrival fit, no horizontal overflow, tap-to-enter, light, sonar, tap-first whisper copy, explore scene, bottom-sheet field guide / riddle / help / settings, horizontal rail to Hadal, photo layout, touch PNG download, exit — zero errors | **32 / 32 passed** | [report](shots/qa-mobile/qa-mobile-report.json) · [log](shots/qa-mobile/qa-log.txt) · [screenshots](shots/qa-mobile/) |
 | **Viewports, focus & calm** (`scripts/qa-views.mjs`) | 1366×768, 1024×768, 844×390 and 667×375 landscape phones, 320×568 small portrait; dialog focus trap, specimen heading focus, back-focus restore, opener restore; epigraph overlay; system reduced-motion start + calm toggle persistence; zero errors | **21 / 21 passed** | [report](shots/qa-views/qa-views-report.json) · [log](shots/qa-views/qa-log.txt) · [screenshots](shots/qa-views/) |
 
@@ -206,6 +207,15 @@ npm run qa:views                # 21 checks
 ```
 
 The scripts launch Chrome from `C:/Program Files/Google/Chrome/Application/chrome.exe`; set `CHROME=/path/to/chrome` to point elsewhere. Reports and logs are written to `shots/`.
+
+---
+
+## Hosting & deployment
+
+- **Live site:** <https://ginushmal.github.io/lumen-living-abyss/> — free forever on GitHub Pages, HTTPS enforced.
+- **Source:** <https://github.com/Ginushmal/lumen-living-abyss> — every push to `main` runs `.github/workflows/deploy.yml`: `npm ci` → `npm run build` → upload `dist/` → deploy to GitHub Pages. No secrets, servers or paid services are involved.
+- **Portable bundle:** `npm run build` produces a self-contained ~2 MB `dist/` with relative asset URLs — drop it on any free static host (GitHub Pages, Cloudflare Pages, Netlify, Vercel, itch.io) and it works from a subpath or domain root.
+- **Local launcher:** `LUMEN.cmd` serves the same production build on `http://127.0.0.1:4173/` with a double-click.
 
 ---
 

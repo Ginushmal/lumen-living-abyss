@@ -196,7 +196,7 @@ await wait(6400);
   check('the leviathan crosses the frame', d.whaleActive === true && d.whaleAlpha > 0.75 && d.known.includes('balaena'), `alpha=${Number(d.whaleAlpha).toFixed(2)} t=${Number(d.whaleT).toFixed(2)}`);
   check('field guide now holds the whale', d.known.includes('balaena') && u.discovered.includes('balaena'));
 }
-await page.waitForFunction(() => window.__lumen.engine.getDebugState().whaleActive === false, null, { timeout: 32000 });
+await page.waitForFunction(() => window.__lumen.engine.getDebugState().whaleActive === false, null, { timeout: 65000 });
 await wait(450);
 {
   const d = await dbg();
@@ -453,7 +453,7 @@ await page.close();
   }
   await page2.keyboard.press('5');
   await page2
-    .waitForFunction(() => window.__lumen.engine.getDebugState().depthCurrent > 3.85, null, { timeout: 12000 })
+    .waitForFunction(() => window.__lumen.engine.getDebugState().depthCurrent > 3.85, null, { timeout: 18000 })
     .catch(() => {});
   await page2.waitForTimeout(200);
   {
